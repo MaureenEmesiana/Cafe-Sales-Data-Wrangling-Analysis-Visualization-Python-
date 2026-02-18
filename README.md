@@ -3,7 +3,7 @@ This project presents a business-focused analysis of café transactional data, a
 
 ### Project Overview
 
-The objective of this analysis was to transform raw café sales data into structured, decision-ready insights. The workflow reflects a typical BI analysis process — from data preparation to exploratory analysis and visual storytelling.
+The objective of this analysis was to transform raw café sales data into structured, decision-ready insights. The workflow reflects a typical BI analysis process, from data preparation to exploratory analysis and visual storytelling.
 
 ### Data Preparation & Transformation
 
